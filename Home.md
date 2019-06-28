@@ -29,6 +29,7 @@ My methodology is just to add stuff I find I do repetitively when doing problem 
 
 * Document the code
 * Decide if `ptable_data.txt` should be in another format
+* Add all 118 known elements to `ptable_data.txt`
 * Implement % composition by mass
 * Implement finding theoretical yields
 * Implement finding moles of specific amounts in substances
