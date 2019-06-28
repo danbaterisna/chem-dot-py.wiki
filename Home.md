@@ -25,7 +25,7 @@ python chem.py -g X CH4
 python chem.py -m X Mg(OH)2
 
 # Currently reworking mole syntax to be:
-python chem.py --from grams --to items GIVEN COMPOUND
+python chem.py --conv grams items GIVEN COMPOUND
 ```
 
 ## ptable
