@@ -5,6 +5,8 @@ The utilities currently available include:
 * mole, for working with molar masses
 * ptable, for looking up periodic table info
 
+This aims to give a sketch of chem.py's utilities. When in doubt, `-h` is your friend.
+
 ## mole
 `mole` assists in calculations involving the mole concept.
 
@@ -23,6 +25,21 @@ python chem.py -g X CH4
 python chem.py -m X Mg(OH)2
 ```
 
+## ptable
+`ptable` encodes periodic table information.
+
+Invoke using `python chem.py ptable ...`
+
+Examples
+
+```
+# Information on helium
+# These are all equivalent.
+python chem.py ptable -a 2
+python chem.py ptable -s He
+python chem.py ptable -n helium # case insensitive
+```
+
 ## TODO
 
 My methodology is just to add stuff I find I do repetitively when doing problem sets. Pull requests appreciated.
@@ -30,6 +47,7 @@ My methodology is just to add stuff I find I do repetitively when doing problem 
 * Document the code
 * Decide if `ptable_data.txt` should be in another format
 * Add all 118 known elements to `ptable_data.txt`
+* Add an interface when chem.py is run standalone, to make it more accessible to non-CLI users
 * Implement % composition by mass
 * Implement finding theoretical yields
 * Implement finding moles of specific amounts in substances
