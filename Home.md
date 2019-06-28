@@ -51,3 +51,4 @@ My methodology is just to add stuff I find I do repetitively when doing problem 
 * Implement % composition by mass
 * Implement finding theoretical yields
 * Implement finding moles of specific amounts in substances
+* Implement molecular/atomic counts in `mole`
