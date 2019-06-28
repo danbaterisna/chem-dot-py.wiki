@@ -23,6 +23,9 @@ python chem.py -g X CH4
 
 # Finds moles in X grams of magnesium hydroxide
 python chem.py -m X Mg(OH)2
+
+# Currently reworking mole syntax to be:
+python chem.py --from grams --to items GIVEN COMPOUND
 ```
 
 ## ptable
