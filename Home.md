@@ -19,13 +19,13 @@ Examples:
 python chem.py mole NaCl
 
 # Finds mass of X moles of methane
-python chem.py -g X CH4
+python chem.py -c moles grams X CH4
 
 # Finds moles in X grams of magnesium hydroxide
-python chem.py -m X Mg(OH)2
+python chem.py -c m g X Mg(OH)2
 
-# Currently reworking mole syntax to be:
-python chem.py --conv grams items GIVEN COMPOUND
+# Finds number of atoms in X grams of carbon
+python chem.py --conv grams items X C
 ```
 
 ## ptable
