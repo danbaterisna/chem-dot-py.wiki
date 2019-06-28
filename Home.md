@@ -14,7 +14,7 @@ Invoke using `python chem.py mole ...`
 
 Examples:
 
-```
+```bash
 # Finds molar mass of NaCl
 python chem.py mole NaCl
 
@@ -32,7 +32,7 @@ Invoke using `python chem.py ptable ...`
 
 Examples
 
-```
+```bash
 # Information on helium
 # These are all equivalent.
 python chem.py ptable -a 2
