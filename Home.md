@@ -43,6 +43,24 @@ python chem.py ptable -s He
 python chem.py ptable -n helium # case insensitive
 ```
 
+# compd
+
+`compd` helps in compound-wise properties.
+
+Invoke using `python chem.py compd ...`
+
+Examples:
+```
+# Find empirical formula of glucose
+python chem.py compd empi C6H12O6
+
+# Find molecular formula of acetone
+python chem.py compd molec (CH3)2CO
+
+# Find percent composition by mass of sulfuric acid
+python chem.py compd pcbm H2SO4
+```
+
 ## TODO
 
 My methodology is just to add stuff I find I do repetitively when doing problem sets. Pull requests appreciated.
