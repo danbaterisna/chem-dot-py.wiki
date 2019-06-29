@@ -6,6 +6,7 @@ The utilities currently available include:
 
 * mole, for working with molar masses
 * ptable, for looking up periodic table info
+* compd, for compound information
 
 This aims to give a sketch of chem.py's utilities. When in doubt, `-h` is your friend.
 
