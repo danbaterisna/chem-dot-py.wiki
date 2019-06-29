@@ -1,3 +1,5 @@
+
+***
 # chem.py
 
 The utilities currently available include:
@@ -69,7 +71,15 @@ My methodology is just to add stuff I find I do repetitively when doing problem 
 * Decide if `ptable_data.txt` should be in another format
 * Add all 118 known elements to `ptable_data.txt`
 * Add an interface when chem.py is run standalone, to make it more accessible to non-CLI users
-* Implement % composition by mass
+
 * Implement finding theoretical yields
-* Implement finding moles of specific amounts in substances
+
+***
+These are finished:
+
+* Implement % composition by mass
 * Implement molecular/atomic counts in `mole`
+
+***
+These ideas were discarded.
+* Implement finding moles of specific amounts in substances: One could use `compd molec` to find the count of that atom, then use that, along with the output of `mole --conv X moles`.
