@@ -74,6 +74,8 @@ My methodology is just to add stuff I find I do repetitively when doing problem 
 * Add an interface when chem.py is run standalone, to make it more accessible to non-CLI users
 
 * Implement finding theoretical yields
+* Implement reaction stoich, limiting reagents
+* Implement reaction balancing
 
 ***
 These are finished:
