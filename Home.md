@@ -64,6 +64,12 @@ python chem.py compd molec (CH3)2CO
 python chem.py compd pcbm H2SO4
 ```
 
+# interact/iexit
+
+`interact` enters interactive mode, where you can enter commands without the `python chem.py` prefix.
+
+`iexit` exits from interactive mode.
+
 ## TODO
 
 My methodology is just to add stuff I find I do repetitively when doing problem sets. Pull requests appreciated.
